@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HtmlDocNet.Tests/HtmlDocNet.Tests.csproj" />
+  <Project Path="HtmlDocNet/HtmlDocNet.csproj" />
+</Solution>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chapter 2: Main Content</title>
+</head>
+<body>
+    <h1>Chapter 2: Main Content</h1>
+    
+    <p>This chapter contains the main content of our test document. It demonstrates 
+    more complex formatting and structure.</p>
+    
+    <h2>2.1 Features</h2>
+    <p>HTMLDOC supports a wide variety of HTML features:</p>
+    
+    <h3>2.1.1 Text Formatting</h3>
+    <p>Basic text formatting includes <strong>bold</strong>, <em>italic</em>, 
+    and <u>underlined</u> text. You can also use <code>monospace</code> for code snippets.</p>
+    
+    <h3>2.1.2 Lists</h3>
+    <p>Both ordered and unordered lists are supported:</p>
+    <ul>
+        <li>Unordered item 1</li>
+        <li>Unordered item 2
+            <ul>
+                <li>Nested item 2.1</li>
+                <li>Nested item 2.2</li>
+            </ul>
+        </li>
+        <li>Unordered item 3</li>
+    </ul>
+    
+    <h2>2.2 Code Examples</h2>
+    <p>Here's a simple code example:</p>
+    <pre><code>public async Task&lt;HtmlDocResult&gt; GeneratePdf()
+{
+    var htmlDoc = new HtmlDoc();
+    return await htmlDoc
+        .AddFile("input.html")
+        .SetOutputFormat(OutputFormat.Pdf)
+        .SetDocumentMode(DocumentMode.Book)
+        .GenerateToFileAsync("output.pdf");
+}</code></pre>
+    
+    <h2>2.3 Tables</h2>
+    <p>HTMLDOC can render basic tables:</p>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Feature</th>
+            <th>Supported</th>
+            <th>Notes</th>
+        </tr>
+        <tr>
+            <td>PDF Output</td>
+            <td>Yes</td>
+            <td>Multiple PDF versions</td>
+        </tr>
+        <tr>
+            <td>PostScript</td>
+            <td>Yes</td>
+            <td>PS1, PS2, PS3</td>
+        </tr>
+        <tr>
+            <td>EPUB</td>
+            <td>Yes</td>
+            <td>EPUB 2.0</td>
+        </tr>
+    </table>
+    
+    <h2>2.4 Summary</h2>
+    <p>This chapter demonstrates various HTML elements that can be converted to PDF 
+    using HTMLDOC and the HtmlDocNet wrapper.</p>
+</body>
+</html>

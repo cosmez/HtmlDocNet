@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net6.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    
+    <!-- Package metadata -->
+    <PackageId>HtmlDocNet</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>HtmlDocNet Contributors</Authors>
+    <Company>HtmlDocNet</Company>
+    <Product>HtmlDocNet</Product>
+    <Description>A .NET wrapper for the HTMLDOC command-line tool. Convert HTML and Markdown to PDF, PostScript, HTML, and EPUB formats with a type-safe, async-first API.</Description>
+    <PackageTags>htmldoc;pdf;conversion;html;markdown;epub;postscript;document</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/cosmez/HtmlDocNet</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/cosmez/HtmlDocNet</PackageProjectUrl>
+    <Copyright>Copyright © 2026</Copyright>
+  </PropertyGroup>
+
+</Project>
